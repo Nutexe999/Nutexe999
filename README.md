@@ -23,7 +23,7 @@ I break things to make them safer: penetration testing, vulnerability research, 
 
 | Platform | Profile | Highlights |
 | :-- | :-- | :-- |
-| **Patchstack** | [researcher page](https://patchstack.com/database/researchers/03698a3e-8f4e-4829-9521-d6fa95d54d94) | <!--PS-->Rank #89 · 2 reports<!--/PS--> · LA-Studio Element Kit for Elementor (DoS, CVSS 5.3) |
+| **Patchstack** | [researcher page](https://patchstack.com/database/researchers/03698a3e-8f4e-4829-9521-d6fa95d54d94) | <!--PS-->Rank #93 · 2 reports<!--/PS--> · LA-Studio Element Kit for Elementor (DoS, CVSS 5.3) |
 | **Bugcrowd** | [Nutexe](https://bugcrowd.com/h/Nutexe) | **NASA** Hall of Fame |
 
 ## `> penetration-testing`
